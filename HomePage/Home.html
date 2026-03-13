@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Institute of Digital Risk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+color:#222;
+line-height:1.6;
+}
+
+section{
+padding:70px 10%;
+}
+
+/* NAVBAR */
+
+header{
+position:sticky;
+top:0;
+background:black;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 10%;
+}
+
+nav h2{
+color:#ff7a00;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+nav a:hover{
+color:#ff7a00;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#ff7a00,#000);
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+background:white;
+color:black;
+text-decoration:none;
+font-weight:600;
+border-radius:4px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff7a00;
+color:white;
+}
+
+/* ABOUT */
+
+.about p{
+max-width:800px;
+margin:auto;
+text-align:center;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+flex:1;
+border:1px solid #eee;
+padding:30px;
+border-radius:8px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#ff7a00;
+}
+
+/* COMMUNITY */
+
+.community{
+background:#f7f7f7;
+text-align:center;
+}
+
+.community p{
+max-width:800px;
+margin:auto;
+}
+
+/* CONTACT */
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:4px;
+font-family:inherit;
+}
+
+button{
+padding:12px;
+border:none;
+background:#ff7a00;
+color:white;
+font-weight:600;
+cursor:pointer;
+border-radius:4px;
+}
+
+button:hover{
+background:black;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav ul{
+gap:15px;
+font-size:12px;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+.cards{
+flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h2>IDR</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#model">Model</a></li>
+<li><a href="#community">Community</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Advancing the Future of Digital Risk</h1>
+
+<p>
+The Institute of Digital Risk (IDR) trains and deploys digital risk professionals,
+combining academic insight with real-world industry experience to prepare
+the next generation of cyber and technology risk practitioners.
+</p>
+
+<a class="btn" href="#model">Explore Programs</a>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<h2>About IDR</h2>
+
+<p>
+The Institute of Digital Risk is an industry-led training and deployment
+institute focused on preparing professionals for digital, cyber and technology
+risk roles in regulated and high-consequence environments.
+</p>
+
+<p>
+Through collaboration with leading academic partners and real industry
+projects, IDR bridges the gap between theoretical knowledge and practical
+experience. The institute works closely with universities and organisations
+to develop talent capable of addressing modern digital risk challenges.
+</p>
+
+</section>
+
+
+<!-- MODEL -->
+
+<section id="model">
+
+<h2 style="text-align:center;">Our Model</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Academy</h3>
+<p>
+Training programs and bootcamps designed for students and professionals
+looking to build expertise in digital risk, cybersecurity and AI governance.
+</p>
+</div>
+
+<div class="card">
+<h3>Innovation & Incubation</h3>
+<p>
+Developing new frameworks, intellectual property and risk models to
+address emerging challenges in AI, digital systems and technology risk.
+</p>
+</div>
+
+<div class="card">
+<h3>Advisory Services</h3>
+<p>
+Supporting organisations with implementation of risk frameworks such as
+NIST, ISO 27001 and NIS2 through practical guidance and expertise.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- COMMUNITY -->
+
+<section id="community" class="community">
+
+<h2>Our Community</h2>
+
+<p>
+IDR supports a growing community of students, early-career professionals
+and industry practitioners who want to build careers in digital and cyber
+risk. The institute works with sectors such as financial services,
+technology companies and critical infrastructure organisations that
+require strong digital risk capabilities.
+</p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 style="text-align:center;">Register Your Interest</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 Institute of Digital Risk</p>
+
+</footer>
+
+<script>
+
+/* SMOOTH SCROLL */
+
+document.querySelectorAll('nav a').forEach(anchor=>{
+anchor.addEventListener('click',function(e){
+e.preventDefault();
+
+document.querySelector(this.getAttribute('href'))
+.scrollIntoView({
+behavior:'smooth'
+});
+
+});
+});
+
+</script>
+
+</body>
+</html>
